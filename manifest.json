@@ -2,7 +2,7 @@
 {
   "name": " CALCULATOR",
   "short_name": "CALCULATOR",
-  "start_url": "./",
+  "start_url": "./?v=2", 
   "scope": "./",
   "display": "standalone",
   "background_color": "#10131c",
