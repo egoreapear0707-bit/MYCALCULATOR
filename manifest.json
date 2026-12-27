@@ -1,0 +1,9 @@
+{
+  "name": "My Dark Calculator",
+  "short_name": "Calculator",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10131c",
+  "theme_color": "#10131c"
+}
