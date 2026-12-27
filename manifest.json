@@ -1,7 +1,7 @@
 
 {
-  "name": "My Dark Calculator",
-  "short_name": "Calculator",
+  "name": " CALCULATOR",
+  "short_name": "CALCULATOR",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
